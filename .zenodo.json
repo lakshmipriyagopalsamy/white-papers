@@ -1,0 +1,49 @@
+{
+  "title": "CATS: An Engineering Practice for Absorbing Change Safely",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>White paper, version 1.0 (December 2026). CATS is a software-engineering practice for keeping a system's capacity to absorb change in step with how fast change is produced. Its four controls are Contracts, Automated verification, Telemetry and Simplification, resting on named human ownership. The paper defines the absorption model and delivery debt, shows where delivery debt hides, describes each control with a minimum practice and an observable signal, pairs each DORA outcome metric with an earlier warning signal, and gives decision rules for when to scale AI-assisted delivery, when to hold, and which control to strengthen first. It generalizes CATS from refactoring guardrails to every kind of change across the software life cycle, including changes made by AI agents.</p>",
+  "creators": [
+    {
+      "name": "Gopalsamy, Lakshmi Priya",
+      "orcid": "0009-0002-3628-2540"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "CATS framework",
+    "delivery debt",
+    "absorption capacity",
+    "AI-assisted software development",
+    "software engineering practice",
+    "DORA metrics",
+    "software maintenance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24521870",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.52783/jisem.v11i2s.14423",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.22399/ijcesen.4968",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.computer.org/publications/tech-news/trends/refactoring-playbook",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://medium.com/@lakshmipriyagopalsamy/ai-accelerated-delivery-needs-refactoring-guardrails-377d69c5e22b",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
