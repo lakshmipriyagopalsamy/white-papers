@@ -5,7 +5,7 @@ Lakshmi Priya Gopalsamy, Independent Researcher · ORCID 0009-0002-3628-2540
 License: CC BY 4.0
 
 **Cite as:** Gopalsamy, L. P. *CATS: An Engineering Practice for Absorbing Change Safely* (white paper,
-version 1.0), 2026. doi:[assigned when version 1.0 is archived]
+version 1.0), 2026. doi:[10.5281/zenodo.24846940](https://doi.org/10.5281/zenodo.24846940)
 
 ## Summary
 
